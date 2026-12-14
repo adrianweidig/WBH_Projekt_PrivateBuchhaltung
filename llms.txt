@@ -1,0 +1,20 @@
+# Private Buchhaltung — Java-Studienprojekt
+
+> Studienprojekt zur privaten Buchhaltung mit JavaFX, JPro, SQLite und Gradle. Enthält Java-Quellcode, Klassendiagramme sowie JavaDoc auf Deutsch und Englisch.
+
+Student project exploring personal bookkeeping in Java with JavaFX, JPro and SQLite. Includes class diagrams and generated API documentation in German and English.
+
+Die Projektpflege ruht seit dem 18.02.2025.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/WBH_Projekt_PrivateBuchhaltung/main/README.md)
+- [Java-Quellcode](https://github.com/adrianweidig/WBH_Projekt_PrivateBuchhaltung/tree/main/src/main/java)
+- [Klassendiagramm](https://raw.githubusercontent.com/adrianweidig/WBH_Projekt_PrivateBuchhaltung/main/18-02-2025_ClassesDiagram.png)
+- [JavaDoc auf Deutsch](https://github.com/adrianweidig/WBH_Projekt_PrivateBuchhaltung/blob/main/docs/de/index.html)
+- [English Javadoc](https://github.com/adrianweidig/WBH_Projekt_PrivateBuchhaltung/blob/main/docs/en/index.html)
+- [Gradle-Build](https://raw.githubusercontent.com/adrianweidig/WBH_Projekt_PrivateBuchhaltung/main/build.gradle)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/WBH_Projekt_PrivateBuchhaltung/main/LICENSE)
